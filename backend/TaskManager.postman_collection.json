@@ -1,0 +1,366 @@
+{
+	"info": {
+		"_postman_id": "a1b7c699-02f5-45fe-bf31-57fff221aac2",
+		"name": "TaskManager",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "29445814"
+	},
+	"item": [
+		{
+			"name": "Register",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Ali\",\r\n  \"email\": \"ali@example.com\",\r\n  \"password\": \"ALI123\",\r\n  \"role\": \"member\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:7000/api/auth/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "7000",
+					"path": [
+						"api",
+						"auth",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Ali\",\r\n  \"email\": \"ali@example.com\",\r\n  \"password\": \"ALI123\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:7000/api/auth/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "7000",
+					"path": [
+						"api",
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ListUsers",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGU3ZmRhODA4NDkwNzlhMzNmNDI3ZSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc1OTQxMjIwMiwiZXhwIjoxNzU5NDE1ODAyfQ.d171qBBx3x9TtJSdbi5TPuFurgycmIuTW6CDxZCkbWE",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:7000/api/users",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "7000",
+					"path": [
+						"api",
+						"users"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "createproject",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGU3ZmRhODA4NDkwNzlhMzNmNDI3ZSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc1OTQxMjIwMiwiZXhwIjoxNzU5NDE1ODAyfQ.d171qBBx3x9TtJSdbi5TPuFurgycmIuTW6CDxZCkbWE",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{ \"name\": \"Website Revamp\", \"description\": \"Redesign landing page\" }\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:7000/api/projects",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "7000",
+					"path": [
+						"api",
+						"projects"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "listproject",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGU3ZmRhODA4NDkwNzlhMzNmNDI3ZSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc1OTQxMjIwMiwiZXhwIjoxNzU5NDE1ODAyfQ.d171qBBx3x9TtJSdbi5TPuFurgycmIuTW6CDxZCkbWE",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:7000/api/projects",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "7000",
+					"path": [
+						"api",
+						"projects"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "addmember",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGU3ZmRhODA4NDkwNzlhMzNmNDI3ZSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc1OTQxMjIwMiwiZXhwIjoxNzU5NDE1ODAyfQ.d171qBBx3x9TtJSdbi5TPuFurgycmIuTW6CDxZCkbWE",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{ \"userId\": \"1\" }\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:7000/api/projects/68de7fda80849079a33f427e/members",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "7000",
+					"path": [
+						"api",
+						"projects",
+						"68de7fda80849079a33f427e",
+						"members"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "createtask",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGU3ZmRhODA4NDkwNzlhMzNmNDI3ZSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc1OTQxMjIwMiwiZXhwIjoxNzU5NDE1ODAyfQ.d171qBBx3x9TtJSdbi5TPuFurgycmIuTW6CDxZCkbWE",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"title\": \"Design Homepage\",\r\n  \"dueDate\": \"2025-10-20\",\r\n  \"assignedTo\": \"1\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:7000/api/tasks/68de7fda80849079a33f427e/tasks",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "7000",
+					"path": [
+						"api",
+						"tasks",
+						"68de7fda80849079a33f427e",
+						"tasks"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "listtask",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGU3ZmRhODA4NDkwNzlhMzNmNDI3ZSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc1OTQxMjIwMiwiZXhwIjoxNzU5NDE1ODAyfQ.d171qBBx3x9TtJSdbi5TPuFurgycmIuTW6CDxZCkbWE",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:7000/api/tasks/68de7fda80849079a33f427e/tasks",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "7000",
+					"path": [
+						"api",
+						"tasks",
+						"68de7fda80849079a33f427e",
+						"tasks"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "updatetask",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGU3ZmRhODA4NDkwNzlhMzNmNDI3ZSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc1OTQxMjIwMiwiZXhwIjoxNzU5NDE1ODAyfQ.d171qBBx3x9TtJSdbi5TPuFurgycmIuTW6CDxZCkbWE",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{ \"status\": \"completed\" }\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:7000/api/tasks/68de7fda80849079a33f427e",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "7000",
+					"path": [
+						"api",
+						"tasks",
+						"68de7fda80849079a33f427e"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "deletetask",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGU3ZmRhODA4NDkwNzlhMzNmNDI3ZSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc1OTQxMjIwMiwiZXhwIjoxNzU5NDE1ODAyfQ.d171qBBx3x9TtJSdbi5TPuFurgycmIuTW6CDxZCkbWE",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:7000/api/tasks/68de7fda80849079a33f427e",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "7000",
+					"path": [
+						"api",
+						"tasks",
+						"68de7fda80849079a33f427e"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
